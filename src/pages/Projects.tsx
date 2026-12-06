@@ -8,6 +8,7 @@ import botFoto from '@/assets/bot-atencion.png'
 import wooFoto from '@/assets/woocommerce-plugin.png'
 import infraFoto from '@/assets/infraestructura.png'
 import produccionFoto from '@/assets/control-produccion.png'
+import wuepaFoto from '@/assets/wuepa-tienda.png'
 
 const PROJECT_PHOTOS: Record<string, string> = {
   'Fexton Biocontrol': biocontrolFoto,
@@ -16,6 +17,7 @@ const PROJECT_PHOTOS: Record<string, string> = {
   'Integración Symfony–WooCommerce': wooFoto,
   'Infraestructura, redes y soporte técnico': infraFoto,
   'Control de Producción': produccionFoto,
+  Wuepa: wuepaFoto,
 }
 
 const fexton = EXPERIENCE[0]
@@ -77,6 +79,7 @@ const Projects = () => {
                 siteLink={project.siteLink}
                 technologies={project.technologies}
                 highlights={project.highlights}
+                image={PROJECT_PHOTOS[project.title]}
               />
             </FadeIn>
           ))}

@@ -317,6 +317,24 @@ export const PROJECTS_DATA: readonly Project[] = [
       'Despliegue en Vercel y Render.',
     ],
   },
+  {
+    id: 'wuepa',
+    title: 'Wuepa',
+    period: 'Marzo – agosto de 2026',
+    badge: 'Proyecto académico · Universidad del Valle',
+    siteLink: 'https://wuepajewerly.com/',
+    description:
+      'Tienda web de accesorios para consultar y comprar collares, pulseras, aretes, anillos y sets. El catálogo, las cuentas y los pedidos se apoyan en una API con Node.js y Express, y la información queda en Firebase. Las imágenes de las piezas usan almacenamiento contratado en Firebase. El dominio wuepajewerly.com se adquirió en Namecheap y se enlazó al despliegue del frontend en Vercel: en el registrador se apuntó el DNS del dominio hacia ese proyecto, de modo que la tienda responde en ese dominio y sigue en funcionamiento.',
+    technologies: ['React', 'TypeScript', 'Vite', 'Firebase', 'Firebase Storage', 'Node.js', 'Express', 'Namecheap', 'Vercel', 'Render'],
+    highlights: [
+      'Catálogo por categorías, carrito, pedidos y panel de administración.',
+      'Autenticación con Firebase y perfiles guardados en Firestore.',
+      'Imágenes de productos en Firebase Storage, con almacenamiento contratado para la tienda.',
+      'Alta de productos desde el panel de administración y desde publicaciones de Instagram.',
+      'Dominio wuepajewerly.com adquirido en Namecheap y enlazado al despliegue de Vercel mediante el DNS del registrador.',
+      'Frontend en Vercel, API en Render y compilación con GitHub Actions.',
+    ],
+  },
 ]
 
 export const VALIDATION_MESSAGES = {
